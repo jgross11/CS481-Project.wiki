@@ -18,3 +18,9 @@ Most of the time, the entirety of an Experiment will be populated by data retrie
 
 The Controller further contains lists for the Equipment.
 The list "placedEquipment", contains all of the Equipment which is currently in the lab, and can be interacted with by the user. This contains the same Equipment as the model class, but as references, meaning when Equipment is removed or added to placeEquipment, it does no change the model.
+
+"selectedEquipment" is the Equipment which the user has selected by right clicking on it, and once selected, it will glow light blue on its edges. If no equipment is selected, the selectedEquipment will be null.
+
+"movingEquipment" is the Equipment which the user is currently dragging around the simulation by left clicking and dragging.
+
+"graphics" is the primary object used for rendering to the Experiment. To draw a rectangle in the Experiment, do not call rect() directly, instead, call graphics.rect().
