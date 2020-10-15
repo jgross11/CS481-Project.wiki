@@ -13,8 +13,7 @@ The controller is the name of the model, along with Controller, for "BeakerContr
 
 All rendering is done via P5.js, a very intuitive and easy to use graphics library.
 Methods to draw in an Experiment should contain a parameter for a graphics object, and all rendering should take place on this graphics object. For example, a method call might look like this.
-`
-function drawBeaker(graphics){
+
+`function drawBeaker(graphics){
     graphics.drawImage(x, y, beakerSprite);
-}
-`
+}`
