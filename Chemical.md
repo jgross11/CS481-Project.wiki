@@ -14,7 +14,7 @@ The behavior of equation is currently not properly implemented, and is currently
 
 **getID**
 
-This should return the specific ID of the Chemical, which likely will be based on the equation. Currently, only 3 example Chemicals have IDs, though Chemicals can have any attributes. These IDs are primarily used for sending chemicals to the database. This method represents all of the Chemicals which can be stored in the database.
+This should return the specific ID of the Chemical, which likely will be based on the equation. Currently, only 3 example Chemicals have IDs, though Chemicals can have any attributes.
 
 # **Controller**
 
