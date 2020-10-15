@@ -9,6 +9,7 @@ The controller is the name of the model, along with Controller, for "BeakerContr
 
 
 
+
 **Rendering**
 
 All rendering is done via P5.js, a very intuitive and easy to use graphics library.
@@ -17,6 +18,7 @@ Methods to draw in an Experiment should contain a parameter for a graphics objec
 `function drawBeaker(graphics){
     graphics.drawImage(x, y, beakerSprite);
 }`
+
 
 
 
