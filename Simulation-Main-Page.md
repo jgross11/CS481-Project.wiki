@@ -14,5 +14,5 @@ Methods to draw in an Experiment should contain a parameter for a graphics objec
 `
 function drawBeaker(graphics){
     graphics.drawImage(x, y, beakerSprite);
-}\n
+}
 `
