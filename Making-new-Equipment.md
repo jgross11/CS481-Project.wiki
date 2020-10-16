@@ -12,12 +12,16 @@ class Pencil extends EquipmentObject{
 class PencilController2D extends EquipmentObjectController2D{
 }
 ```
+Next, add any fields to Pencil, as well as appropriate setters, specific to pencils.
+
+Next implement any methods or fields in PencilController2D, specific to pencils.
+
 Note, some of the following methods may be implemented by other sub classes, for example, if Pencil extended Container, then reset() would not necessarily need implementation. 
 
 Next, implement getID() in Pencil. This should return an integer representing the ID of Pencil. This ID should be defined in ObjectIDs.js, and should be a different integer from all other IDs. This ID should be added under the comment "Constants for IDs of Equipment".
 
 Next, implement reset() in PencilController2D, which should bring the Pencil to a default state, as if it was taken directly off a shelf.
 
-Next, implement idToFunc and funcToId in PencilController2D. These should convert an integer ID to a function and vice versa. All functions for these parameters should take exactly one parameter, another ExperimentObjectController2D, which will interact with the PencilController2D.
+Next, implement idToFunc and funcToId in PencilController2D. These should convert an integer ID to a function and vice versa. All functions for these parameters should take exactly one parameter, another ExperimentObjectController2D, which will interact with the PencilController2D. The function IDs should be defined as constants in the top of the file. See Container.js for an example.
 
-Next, add any fields to Pencil, as well as appropriate setters.
+At this point, Pencil should be able to work in the simulation, however, for it to be stored and loaded by the database or Experiment parser, it must be added to idToEquipment in ObjectIDs.js. To do this, add a new case in the switch statement with the ID constant for Pencil, and return a new PencilController2D containing a new Pencil object.
