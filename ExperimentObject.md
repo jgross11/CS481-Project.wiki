@@ -1,6 +1,8 @@
-# **Model**
-
 An ExperimentObject is an object which can be used in an Experiment. This currently means Chemicals and Equipment.
+
+To see examples of how to create a new Equipment, look at Container and Beaker.
+
+# **Model**
 
 ExperimentObjects all have a mass, this is the only common attribute. The main purpose of ExperimentObject is for Chemical and Equipment controllers to have shared methods with their own implementations.
 
