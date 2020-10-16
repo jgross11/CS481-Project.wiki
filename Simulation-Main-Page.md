@@ -13,9 +13,11 @@ The controller is the name of the model, along with Controller, for "BeakerContr
 All rendering is done via P5.js, a very intuitive and easy to use graphics library.
 Methods to draw in an Experiment should contain a parameter for a graphics object, and all rendering should take place on this graphics object. For example, a method call might look like this.
 
-`function drawBeaker(graphics){
+```
+function drawBeaker(graphics){
     graphics.drawImage(x, y, beakerSprite);
-}`
+}
+```
 
 All constant values used in render, i.e., x and y coordinates, scalars, width and height, should all be defined in constants in RenderConstants2D.js, located in Util. Each constant should have a descriptive name describing where it is used, and should be given a descriptive comment for what it does. This is to prevent magic numbers from existing in rendering methods, and if anything for the render methods needs to change, it can be updated in one place.
 
