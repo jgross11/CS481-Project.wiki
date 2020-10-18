@@ -5,7 +5,7 @@ Experiments hold all of the information, and process all of the systems for simu
 
 The core of the code is split into two class types, the model, and the controller.
 The model is simply the name of the object, for example the class "Beaker" is the beaker model.
-The controller is the name of the model, along with Controller, for "BeakerController". Controllers also act on certain dimensions, meaning they are also marked with 2D, for the full name "BeakerController2D". For now, all controllers are 2D, and any new controllers should be labeled as such.
+The controller is the name of the model, along with Controller, for example, "BeakerController". Controllers also act on certain dimensions, meaning they are also marked with 2D, for the full name "BeakerController2D". For now, all controllers are 2D, and any new controllers should be labeled as such.
 
 
 # **Rendering**
