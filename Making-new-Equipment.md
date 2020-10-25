@@ -22,7 +22,9 @@ Next, implement getID() in Pencil. This should return an integer representing th
 
 Next, implement reset() in PencilController2D, which should bring the Pencil to a default state, as if it was taken directly off a shelf.
 
-Next, implement idToFunc and funcToId in PencilController2D. These should convert an integer ID to a function and vice versa. All functions for these parameters should take exactly one parameter, another ExperimentObjectController2D, which will interact with the PencilController2D. The function IDs should be defined as constants in the top of the file. See Container.js for an example.
+Next, implement idToFunc() and funcToId() in PencilController2D. These should convert an integer ID to a function and vice versa. All functions for these parameters should take exactly one parameter, another ExperimentObjectController2D, which will interact with the PencilController2D. The function IDs should be defined as constants in the top of the file. All function IDs should be integers greater than or equal to 1. See Container.js for an example.
+
+Next, implement getFuncDescriptions() in PencilController2D. This should return a list of all of the descriptions for each function, based on the function IDs from idToFunc() and funcToId().
 
 Finally, be sure to add Pencil.js script to the main simulator page, and test cases file, and to create unit tests for all methods in Pencil.
 
