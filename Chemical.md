@@ -2,6 +2,8 @@
 
 Currently, Chemicals act as real chemicals, but do not have chemical interactions set up.
 
+To add a new element or compound, go to initTestChemProperties at the bottom of ChemProperties.js and add a new call to makeElement or makeCompound, following the parameters as described.
+
 # **Model**
 
 Chemicals currently hold mass, temperature, concentration, matterState, and properties.
