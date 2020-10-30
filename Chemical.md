@@ -1,16 +1,14 @@
 # **Chemical**
 
-Currently, all Chemicals only act as colored liquid, and as a place holder for real chemistry, when Chemicals interact, they change color. The code is set up to allow for new behavior to be implemented.
+Currently, Chemicals act as real chemicals, but do not have chemical interactions set up.
 
 # **Model**
 
-Chemicals currently hold mass, temperature, texture, concentration, matterState, and equation.
+Chemicals currently hold mass, temperature, concentration, matterState, and properties.
 
 Concentration, temperature, and matterState are currently unused, but are set up for use.
 
-All textures are currently assumed to be a list of 3 integers, each in the range [0-255], for the rgb color values of the Chemicals. Once real Chemicals are introduced, this texture should also be able to be an image.
-
-The behavior of equation is currently not properly implemented, and is currently used as a placeholder for IDs.
+Properties are an object which holds static information about chemicals, like molar mass. These can be created with an ElementProperties object and a corresponding atomic number, or ID for the case of a made up element.
 
 **getID**
 
