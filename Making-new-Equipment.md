@@ -7,7 +7,7 @@ First, create a file Pencil.js. This should be placed in the ExperimentObjects d
 Next, inside Pencil.js create two classes, Pencil and PencilController2D as follows:
 Note, if Pencil is a sub class of a different object than EquipmentObject, it should extend that object.
 ```
-class Pencil extends EquipmentObject{
+class Pencil extends Equipment{
 }
 class PencilController2D extends EquipmentController2D{
 }
