@@ -9,7 +9,7 @@ Note, if Pencil is a sub class of a different object than EquipmentObject, it sh
 ```
 class Pencil extends EquipmentObject{
 }
-class PencilController2D extends EquipmentObjectController2D{
+class PencilController2D extends EquipmentController2D{
 }
 ```
 Next, add any fields to Pencil, as well as appropriate setters, specific to pencils.
